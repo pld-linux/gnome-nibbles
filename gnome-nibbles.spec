@@ -2,12 +2,12 @@
 Summary:	GNOME Nibbles - classic snake game
 Summary(pl.UTF-8):	Nibbles dla GNOME - klasyczna gra w węża
 Name:		gnome-nibbles
-Version:	4.6.2
+Version:	4.6.3
 Release:	1
 License:	GPL v3+
 Group:		X11/Applications/Games
 Source0:	https://download.gnome.org/sources/gnome-nibbles/4.6/%{name}-%{version}.tar.xz
-# Source0-md5:	f869fcc67154eb607fad5d5eb7ac2184
+# Source0-md5:	ad10733b6e58454717632e626f07c20d
 URL:		https://gitlab.gnome.org/GNOME/gnome-nibbles/-/wikis/home
 BuildRequires:	AppStream
 BuildRequires:	gettext-tools
